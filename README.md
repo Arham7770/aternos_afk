@@ -52,10 +52,10 @@ Here’s how your `config.json` should look:
 
 ```json
 {
-  "ip": "your-server.aternos.me",
-  "port": 12345,
-  "name": "YourBotName",
-  "version": "1.21.4"
+  "ip": "football.aternos.me",
+  "port": 12053,
+  "name": "nobody",
+  "version": "24.1.4"
 }
 ```
 
