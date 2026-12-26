@@ -55,7 +55,7 @@ Here’s how your `config.json` should look:
   "ip": "football.aternos.me",
   "port": 12053,
   "name": "nobody",
-  "version": "24.1.4"
+  "version": "26.4.1"
 }
 ```
 
